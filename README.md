@@ -4,7 +4,7 @@
 
 [Baixar pelo GitHub Releases](https://github.com/onekaer/lua-/releases/latest) · [Histórico de versões](https://github.com/onekaer/lua-/releases) · [Canal do atualizador](https://github.com/onekaer/lua-/releases/latest/download/LUA-atualizacoes.json)
 
-**Windows 10/11 x64 · Em beta · Versão atual: 1.11.0**
+**Windows 10/11 x64 · Em beta · Versão atual: 1.12.0**
 
 O app está em desenvolvimento. Sensores, captura de FPS e sobreposições dependem do hardware, das permissões e do jogo. A versão atual ainda não possui assinatura digital de um editor reconhecido e pode receber um aviso do SmartScreen. Veja [distribuição e assinatura](DISTRIBUICAO.md).
 
@@ -36,6 +36,9 @@ Indicador visível no monitor e excluído do fluxo de captura do LUA. A prévia 
 
 ## Recursos da edição Windows
 
+- **Barra na Taskbar com escolha exclusiva de lado (Esquerda ou Direita)** — pílulas personalizáveis de armazenamento, RAM, CPU com curva ao vivo, bateria de dispositivo, mídia com equalizador real (NAudio), GPU, rede e saudação, com ocultação automática em jogos/tela cheia.
+- **Aba flutuante com animação Motion (hover ou clique)** — central de widgets reordenáveis com mídia e volume, timer de foco (5 / 15 / 25 min), bateria com gráfico de 24 h + projeção tracejada, anéis de hardware, Notas/Tarefas/Avisos, calendário semanal e ações rápidas.
+- **Dispositivos conectados e bateria** — leitura real via Windows Bluetooth/BLE PnP, XInput, bateria do sistema e HID Battery padrão, histórico 24 h e estimativa baseada apenas em descargas reais observadas.
 - Monitoramento de hardware, processos e diagnóstico local.
 - Temperatura real da CPU com LibreHardwareMonitor/PawnIO e assistente separado quando necessário.
 - FPS automático do jogo reconhecido com PresentMon, sem injeção; 1% low, mínimo e máximo opcionais. Depende de permissão e compatibilidade.

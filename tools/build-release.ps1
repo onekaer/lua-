@@ -29,6 +29,11 @@ $luaPlaytimeProcess=Start-Process -FilePath (Join-Path $luaApp 'LUA.exe') -Argum
 $luaPlaytimeReport=Join-Path $luaChecks 'verification/checks.txt'
 if($luaPlaytimeProcess.ExitCode -ne 0 -or -not (Select-String -LiteralPath $luaPlaytimeReport -SimpleMatch 'RESULTADO: PASSOU')){throw 'Verificação integrada das horas jogadas falhou.'}
 Copy-Item -LiteralPath $luaPlaytimeReport -Destination (Join-Path $luaApp 'VERIFICACAO-HORAS-CI.txt')
+$luaTaskbarChecks=Join-Path $luaStage 'checks-taskbar'
+$luaTaskbarProcess=Start-Process -FilePath (Join-Path $luaApp 'LUA.exe') -ArgumentList @('--verify','--verify-taskbar','--data',('"'+$luaTaskbarChecks+'"')) -WindowStyle Hidden -Wait -PassThru
+$luaTaskbarReport=Join-Path $luaTaskbarChecks 'verification/checks.txt'
+if($luaTaskbarProcess.ExitCode -ne 0 -or -not (Select-String -LiteralPath $luaTaskbarReport -SimpleMatch 'RESULTADO: PASSOU')){throw 'Verificação integrada da barra na taskbar e bateria falhou.'}
+Copy-Item -LiteralPath $luaTaskbarReport -Destination (Join-Path $luaApp 'VERIFICACAO-TASKBAR-CI.txt')
 $luaSensorHost=Join-Path $luaApp 'LuaSensorsHost.exe'
 function Invoke-LuaSensorHost([string]$Argument){$luaErrorLog=Join-Path $luaStage 'sensor-errors.txt';$luaSensorProcess=Start-Process -FilePath $luaSensorHost -ArgumentList $Argument -WindowStyle Hidden -RedirectStandardError $luaErrorLog -Wait -PassThru;if($luaSensorProcess.ExitCode -ne 0){Get-Content -LiteralPath $luaErrorLog;throw ('Teste do serviço de sensores falhou: '+$Argument+' / '+$luaSensorProcess.ExitCode)}}
 # Installation is tested only on this disposable administrator runner, never on users' PCs.
