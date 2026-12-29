@@ -1,7 +1,7 @@
 {
-  "version": "1.20.2",
+  "version": "1.20.3",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "LUA 1.20.2 Beta — Correção do Modal de Importação, Capturas Minimalista e Configurações Organizadas\n\n• Modal de jogos (Adicionar, Escanear pasta e Importar de um launcher) corrigido: agora todos os diálogos do LUA contam com botão fechar (✕) no cabeçalho, suporte à tecla Esc, botão Fechar dedicado e navegação ← Voltar.\n• Aba Capturas totalmente refeita e limpa: removida a caixa grande de captura rápida (gravar/clipes/print/buffer), mantendo somente o botão Abrir pasta, abas segmentadas Vídeos / Clipes / Prints, busca com filtros, modal ⚙ de configurações de captura e cards 16:9 com cantos curvados.\n• Menu de Configurações totalmente reorganizado em 5 categorias claras (Geral, Barra & Menu, Hardware & Alertas, Interface & Dados e Sobre & Atualizações), com linhas estruturadas, sem cards empilhados nem menus aninhados confusos.",
-  "title": "LUA 1.20.2 Beta — Fechamento de Modais Corrigido, Capturas Minimalista e Configurações Organizadas"
+  "notes": "A tela inicial reúne o último jogo, os indicadores de hardware, dispositivos, armazenamento, rede e as cinco capturas mais recentes. Em Personalizar, altere a ordem, a largura e a visibilidade dos cards.\n\nSistema combina os gráficos de CPU, GPU e RAM e mantém Processos e Diagnóstico em abas internas. Rede ganhou um atalho próprio na lateral, com teste de velocidade, tráfego e histórico.",
+  "title": "LUA 1.20.3 Beta — Visão geral, Sistema e Rede"
 }
