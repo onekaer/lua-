@@ -1,7 +1,7 @@
 {
-  "version": "1.20.3",
+  "version": "1.20.4",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "A tela inicial reúne o último jogo, os indicadores de hardware, dispositivos, armazenamento, rede e as cinco capturas mais recentes. Em Personalizar, altere a ordem, a largura e a visibilidade dos cards.\n\nSistema combina os gráficos de CPU, GPU e RAM e mantém Processos e Diagnóstico em abas internas. Rede ganhou um atalho próprio na lateral, com teste de velocidade, tráfego e histórico.",
-  "title": "LUA 1.20.3 Beta — Visão geral, Sistema e Rede"
+  "notes": "A nova barra usa até sete ícones. Abra o menu de três pontos para acessar os outros painéis, ativar o teclado ou sair da sobreposição.\n\nEm Configurações → Interface & Dados, escolha os atalhos, mude a ordem e posicione a barra no topo ou no rodapé. Os painéis de desempenho e capturas ficaram mais compactos.",
+  "title": "LUA 1.20.4 Beta — Barra de sobreposição personalizável"
 }
