@@ -4,7 +4,7 @@
 
 [Baixar pelo GitHub Releases](https://github.com/onekaer/lua-/releases/latest) · [Histórico de versões](https://github.com/onekaer/lua-/releases) · [Canal do atualizador](https://github.com/onekaer/lua-/releases/latest/download/LUA-atualizacoes.json)
 
-**Windows 10/11 x64 · Em beta · Versão atual: 1.14.0**
+**Windows 10/11 x64 · Em beta · Versão atual: 1.15.0**
 
 O app está em desenvolvimento. Sensores, captura de FPS e sobreposições dependem do hardware, das permissões e do jogo. A versão atual ainda não possui assinatura digital de um editor reconhecido e pode receber um aviso do SmartScreen. Veja [distribuição e assinatura](DISTRIBUICAO.md).
 
@@ -37,7 +37,7 @@ Indicador visível no monitor e excluído do fluxo de captura do LUA. A prévia 
 ## Recursos da edição Windows
 
 - **Barra na Taskbar compacta e estável (Esquerda ou Direita)** — 4 pílulas padrão compactas (armazenamento, RAM %, CPU + curva e bateria % por dispositivo selecionado) com extras opcionais (mídia, GPU, rede e saudação), proteção anti-piscar acima da taskbar e ocultação apenas em tela cheia real.
-- **Menu flutuante de tamanho padrão fixo com 4 estilos visuais e animação Motion (hover ou clique)** — troque ao vivo entre Studio Pro, Aurora Glass, Bento Neon e Compacto Zen, com 4 abas equilibradas (Sistema com KPIs + histórico + memória segmentada, Bateria com gráfico 24 h + fixação na barra, Mídia com equalizador NAudio + foco, e Agenda/Notas).
+- **Menu flutuante de tamanho padrão fixo com 4 estilos visuais e nova aba Início** — abre na aba Início com o card Capturas (Print, Clipe 15–120 s e Gravar) + resumo de desempenho, bateria e mídia, além das abas Sistema, Bateria, Mídia e Agenda, trocáveis ao vivo entre Studio Pro, Aurora Glass, Bento Neon e Compacto Zen.
 - **Dispositivos conectados e bateria** — leitura real via Windows Bluetooth/BLE PnP (com pareamento por ContainerId e filtro de serviços como SMS/MMS), escuta passiva HID Report 0x03 (Delux M900 Pro 1D57), Areson 25A7, CompX 3554, Logitech HID++ 2.0, XInput, bateria do sistema e HID Battery padrão, sem percentuais inventados.
 - Monitoramento de hardware, processos e diagnóstico local.
 - Temperatura real da CPU com LibreHardwareMonitor/PawnIO e assistente separado quando necessário.
