@@ -1,7 +1,7 @@
 {
-  "version": "1.20.4",
+  "version": "1.20.5",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "A nova barra usa até sete ícones. Abra o menu de três pontos para acessar os outros painéis, ativar o teclado ou sair da sobreposição.\n\nEm Configurações → Interface & Dados, escolha os atalhos, mude a ordem e posicione a barra no topo ou no rodapé. Os painéis de desempenho e capturas ficaram mais compactos.",
-  "title": "LUA 1.20.4 Beta — Barra de sobreposição personalizável"
+  "notes": "Gravar, Clipe e Print agora seguem o mesmo padrão na sobreposição e no menu da barra de tarefas. Ver galeria fica no cabeçalho. A engrenagem da barra flutuante abre Configurações → Capturas para ajustar pasta, atalhos, duração dos clipes, qualidade e áudio.\n\nDesempenho e Capturas têm a mesma largura inicial e ícones próprios. O pin fixa o painel e mantém os cliques no jogo ao sair da edição. A navegação lateral também foi atualizada.",
+  "title": "LUA 1.20.5 Beta — Capturas e painéis flutuantes"
 }
