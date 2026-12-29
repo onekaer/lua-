@@ -1,7 +1,7 @@
 {
-  "version": "1.19.1",
+  "version": "1.19.2",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "LUA 1.19.1 Beta — Ajuste Fino da Altura do Menu\n\n• Altura exata do menu ajustada (596 px padrão / 568 px Compacto Zen): as abas Início, Sistema e Mídia cabem inteiras sem cortar o card de Capturas, sem barra de rolagem desnecessária e sem espaço vazio no rodapé.\n• Mantém todas as novidades da 1.19.0: menu centralizado com a barra inferior, Sistema ao lado de Início, aba Notas completa, Mídia visual renovada e notificações/aviso discreto de atualização.",
-  "title": "LUA 1.19.1 Beta — Ajuste Fino da Altura do Menu (Sem Corte nem Espaço Vazio)"
+  "notes": "LUA 1.19.2 Beta — Correção Definitiva da Barra na Taskbar\n\n• Barra da taskbar agora vinculada diretamente ao proprietário nativo da barra do Windows (Shell_TrayWnd via GWLP_HWNDPARENT) e protegida contra minimização no Win+D / Mostrar Área de Trabalho.\n• Hooks instantâneos de eventos do Windows (SetWinEventHook) + verificação expandida de z-order (até 512 janelas) e recuperação automática de WS_EX_TOPMOST e reinício do Explorer (TaskbarCreated).\n• Detecção de tela cheia refeita com SHQueryUserNotificationState e exclusão completa de processos/janelas do shell (Explorer, Área de Trabalho, Menu Iniciar): a barra nunca mais some ao abrir aplicativos, alternar janelas ou ir para a área de trabalho — ocultando apenas em jogos/vídeos realmente em tela cheia.",
+  "title": "LUA 1.19.2 Beta — Correção Definitiva da Barra na Taskbar (Não Some ao Abrir Apps ou Ir para a Área de Trabalho)"
 }
