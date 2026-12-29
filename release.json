@@ -1,7 +1,7 @@
 {
-  "version": "1.19.0",
+  "version": "1.19.1",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "LUA 1.19.0 Beta — Menu Centralizado, Notas Completo, Mídia Visual e Notificações de Atualização\n\n• Menu centralizado diretamente acima da barra da taskbar (tanto na Direita quanto na Esquerda) e altura ajustada sem espaço vazio no rodapé.\n• Aba Sistema posicionada logo ao lado de Início (Início · Sistema · Bateria · Mídia · Notas) com migração automática da ordem de abas.\n• Aba Agenda substituída por um workspace completo de Notas: busca instantânea, filtros com contadores (Todas · Notas · Tarefas · Avisos), compositor com título opcional, etiquetas em 5 cores, fixar no topo, botão Colar, barra de progresso de tarefas concluídas e ações rápidas por card (fixar, copiar, editar e excluir).\n• Aba Mídia renovada com cards visuais de captura (Gravar · Clipe com duração ajustável · Print) e atalhos com ícones vetoriais (Galeria · Sobreposição · Abrir LUA).\n• Atualizações aprimoradas: notificação do LUA com botão \"Atualizar agora\", alerta nativo na bandeja do Windows, aviso compacto discreto dentro do menu e do app principal, indicador sutil na barra, barra de progresso no download e escolha do intervalo de verificação (preservando a instalação automática como opção do usuário). Beta sem assinatura digital reconhecida.",
-  "title": "LUA 1.19.0 Beta — Menu Centralizado, Notas Completo, Mídia Visual e Notificações de Atualização"
+  "notes": "LUA 1.19.1 Beta — Ajuste Fino da Altura do Menu\n\n• Altura exata do menu ajustada (596 px padrão / 568 px Compacto Zen): as abas Início, Sistema e Mídia cabem inteiras sem cortar o card de Capturas, sem barra de rolagem desnecessária e sem espaço vazio no rodapé.\n• Mantém todas as novidades da 1.19.0: menu centralizado com a barra inferior, Sistema ao lado de Início, aba Notas completa, Mídia visual renovada e notificações/aviso discreto de atualização.",
+  "title": "LUA 1.19.1 Beta — Ajuste Fino da Altura do Menu (Sem Corte nem Espaço Vazio)"
 }
