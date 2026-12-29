@@ -27,12 +27,12 @@ if($luaProcess.ExitCode -ne 0 -or -not (Select-String -LiteralPath (Join-Path $l
 Copy-Item -LiteralPath (Join-Path $luaChecks 'package-checks.txt') -Destination (Join-Path $luaApp 'VERIFICACAO-CI.txt')
 $luaPlaytimeProcess=Start-Process -FilePath (Join-Path $luaApp 'LUA.exe') -ArgumentList @('--verify','--verify-playtime','--data',('"'+$luaChecks+'"')) -WindowStyle Hidden -Wait -PassThru
 $luaPlaytimeReport=Join-Path $luaChecks 'verification/checks.txt'
-if($luaPlaytimeProcess.ExitCode -ne 0 -or -not (Select-String -LiteralPath $luaPlaytimeReport -SimpleMatch 'RESULTADO: PASSOU')){throw 'Verificação integrada das horas jogadas falhou.'}
+if($luaPlaytimeProcess.ExitCode -ne 0 -or -not (Test-Path -LiteralPath $luaPlaytimeReport) -or -not (Select-String -LiteralPath $luaPlaytimeReport -SimpleMatch 'RESULTADO: PASSOU')){foreach($f in @($luaPlaytimeReport,(Join-Path $luaChecks 'fatal.txt'),(Join-Path $luaChecks 'error.log'))){if(Test-Path -LiteralPath $f){Write-Output ('--- '+$f+' ---');Get-Content -LiteralPath $f}};throw ('Verificação integrada das horas jogadas falhou (exit='+$luaPlaytimeProcess.ExitCode+').')}
 Copy-Item -LiteralPath $luaPlaytimeReport -Destination (Join-Path $luaApp 'VERIFICACAO-HORAS-CI.txt')
 $luaTaskbarChecks=Join-Path $luaStage 'checks-taskbar'
 $luaTaskbarProcess=Start-Process -FilePath (Join-Path $luaApp 'LUA.exe') -ArgumentList @('--verify','--verify-taskbar','--data',('"'+$luaTaskbarChecks+'"')) -WindowStyle Hidden -Wait -PassThru
 $luaTaskbarReport=Join-Path $luaTaskbarChecks 'verification/checks.txt'
-if($luaTaskbarProcess.ExitCode -ne 0 -or -not (Select-String -LiteralPath $luaTaskbarReport -SimpleMatch 'RESULTADO: PASSOU')){throw 'Verificação integrada da barra na taskbar e bateria falhou.'}
+if($luaTaskbarProcess.ExitCode -ne 0 -or -not (Test-Path -LiteralPath $luaTaskbarReport) -or -not (Select-String -LiteralPath $luaTaskbarReport -SimpleMatch 'RESULTADO: PASSOU')){foreach($f in @($luaTaskbarReport,(Join-Path $luaTaskbarChecks 'fatal.txt'),(Join-Path $luaTaskbarChecks 'error.log'))){if(Test-Path -LiteralPath $f){Write-Output ('--- '+$f+' ---');Get-Content -LiteralPath $f}};throw ('Verificação integrada da barra na taskbar e bateria falhou (exit='+$luaTaskbarProcess.ExitCode+').')}
 Copy-Item -LiteralPath $luaTaskbarReport -Destination (Join-Path $luaApp 'VERIFICACAO-TASKBAR-CI.txt')
 $luaSensorHost=Join-Path $luaApp 'LuaSensorsHost.exe'
 function Invoke-LuaSensorHost([string]$Argument){$luaErrorLog=Join-Path $luaStage 'sensor-errors.txt';$luaSensorProcess=Start-Process -FilePath $luaSensorHost -ArgumentList $Argument -WindowStyle Hidden -RedirectStandardError $luaErrorLog -Wait -PassThru;if($luaSensorProcess.ExitCode -ne 0){Get-Content -LiteralPath $luaErrorLog;throw ('Teste do serviço de sensores falhou: '+$Argument+' / '+$luaSensorProcess.ExitCode)}}
