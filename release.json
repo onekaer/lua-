@@ -1,7 +1,7 @@
 {
-  "version": "1.20.7",
+  "version": "1.20.8",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "Notas agora ocupa toda a área do painel. Abra a lista ou a busca ao lado de Nova. O editor salva automaticamente e mostra a barra de formatação quando você escreve ou seleciona texto. Clique com o botão direito no texto ou nas abas para ver as ações.\n\nO pin ao lado do título destaca apenas a nota. Arraste a janela pelo cabeçalho para movê-la e clique novamente no pin para devolvê-la ao painel. A janela fica por cima durante a sessão do LUA.\n\nTambém atualizamos os controles de mídia, reduzimos a altura do painel e suavizamos a transição entre abas. Limites de IA mostra os aplicativos identificados pelo Windows mesmo quando não há leitura de saldo.",
-  "title": "LUA 1.20.7 Beta — Notas em abas e janelas fixadas"
+  "notes": "Na sobreposição, abra Mais → Áudio. O mixer reúne o volume do PC e os aplicativos da saída padrão em cartões individuais. O jogo reconhecido aparece primeiro. Clique na porcentagem para silenciar ou reativar o som.\n\nNos widgets, o player mostra capa, título, progresso e fontes quando o Windows fornece esses dados. Os controles de volume ficam na sobreposição. O menu de clique direito das Notas também ganhou atalhos de formatação.",
+  "title": "LUA 1.20.8 Beta — Mixer de áudio e player de mídia"
 }
