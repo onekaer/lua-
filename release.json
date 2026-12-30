@@ -1,7 +1,7 @@
 {
-  "version": "1.20.10",
+  "version": "1.20.11",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "Configurações ganhou um menu lateral com sete categorias e ícones padronizados. A seção Atualizações reúne os avisos do Windows, o intervalo de verificação e a instalação automática opcional. Clique no aviso para abrir a seção. A instalação aguarda o fim de gravações e exportações.\n\nO Início do painel da barra de tarefas ficou mais compacto e exibe as ações de captura sem rolagem. Removemos os limites de IA e a detecção de aplicativos de IA.",
-  "title": "LUA 1.20.10 Beta — Configurações com menu lateral"
+  "notes": "Em Configurações → Barra e menu, escolha Esquerda ou Direita pelo novo seletor com ícones. A posição muda na hora. O painel Início ganhou o botão Abrir LUA abaixo das capturas.\n\nPadronizamos botões, interruptores, cores e espaçamentos. Os títulos e as descrições das páginas agora acompanham a rolagem.",
+  "title": "LUA 1.20.11 Beta — Controles e posição da barra"
 }
