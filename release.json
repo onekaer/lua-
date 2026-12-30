@@ -1,7 +1,7 @@
 {
-  "version": "1.20.9",
+  "version": "1.20.10",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "A aba Mídia reúne o player, os botões Gravar, Clipe e Print e as três capturas mais recentes do filtro escolhido. Use Ver tudo para abrir a galeria completa. O player ganhou uma transição ao pausar e retomar e botões maiores para trocar de faixa.\n\nO LUA copia automaticamente a captura mais recente para a área de transferência, substituindo o conteúdo anterior. Prints podem ser colados como imagem ou arquivo. Gravações e clipes são copiados como arquivos. Os originais continuam na galeria.\n\nO novo padrão da sobreposição alinha Desempenho e Capturas à esquerda e Áudio à direita. Armazenamento fica em Mais. Notas ganhou uma nova confirmação de exclusão.",
-  "title": "LUA 1.20.9 Beta — Galeria na aba Mídia e capturas no Ctrl+V"
+  "notes": "Configurações ganhou um menu lateral com sete categorias e ícones padronizados. A seção Atualizações reúne os avisos do Windows, o intervalo de verificação e a instalação automática opcional. Clique no aviso para abrir a seção. A instalação aguarda o fim de gravações e exportações.\n\nO Início do painel da barra de tarefas ficou mais compacto e exibe as ações de captura sem rolagem. Removemos os limites de IA e a detecção de aplicativos de IA.",
+  "title": "LUA 1.20.10 Beta — Configurações com menu lateral"
 }
