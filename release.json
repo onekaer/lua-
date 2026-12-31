@@ -1,7 +1,7 @@
 {
-  "version": "1.20.22",
+  "version": "1.20.23",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "Configurações com busca revisada, seletores em tons neutros e botão Voltar no rodapé da barra lateral. A prévia ao vivo foi removida dessa página.\n\nO player usa a capa como fundo quando ela está disponível. Na sobreposição, o volume geral fica abaixo do player e os aplicativos aparecem juntos, com ícones e controles individuais.\n\nA interface usa a fonte Manrope e mantém o tema preto do LUA.\n\nNa aba Sobreposição, personalize a posição, a aparência e as métricas da barra de FPS.",
-  "title": "LUA 1.20.22 Beta — Configurações, player e mixer de áudio"
+  "notes": "Tipografia aprimorada em todo o aplicativo: renderização DirectWrite Ideal com antialiasing em escala de cinza e peso Medium oficial da Manrope, eliminando o serrilhado.\n\nMixer de áudio da sobreposição alinhado ao padrão escuro Órbita Black (#131313 / #262626) no player, volume geral e lista de aplicativos.\n\nBarra flutuante da sobreposição redesenhada no estilo de cápsula com pílula expansível animada na troca de abas e atalho direto para a Galeria.",
+  "title": "LUA 1.20.23 Beta — Tipografia nítida, mixer escuro e barra da sobreposição com Galeria"
 }
