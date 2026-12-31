@@ -1,7 +1,7 @@
 {
-  "version": "1.20.17",
+  "version": "1.20.18",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "Player de mídia e editor de corte de vídeo refeitos: reprodução em tela ampla com barra de transporte padrão (play/pause, -5s/+5s, reiniciar, volume/mudo, atalhos de teclado e etiqueta recolhida no topo) e modo de corte dedicado com linha do tempo única, áreas escurecidas, alças arrastáveis e agulha de posição em tempo real.\n\nCabeçalhos e espaçamentos padronizados em todas as abas no mesmo alinhamento e tipografia. Na aba Jogos, a busca saiu da barra de título e foi para a direita depois de Favoritos junto de Grade/Lista, + Adicionar e opções, com modo lista reformulado. Janela desktop com redimensionamento nativo mais fluido, memória de tamanho, Início nítido sem redução borrada, Rede sem histórico duplicado e Armazenamento com monitoramento mais leve.",
-  "title": "LUA 1.20.17 Beta — Player padrão, corte simplificado, Jogos e espaçamento unificado"
+  "notes": "Janela nativa do Windows 11 completa: cantos arredondados suaves pelo DWM, arrastar da janela maximizada para restaurar sob o mouse, divisão de tela (Aero Snap / 50%) com barra lateral adaptável em modo fino, Snap Layouts no botão Maximizar e redimensionamento fluido pelas 8 bordas tanto no app principal quanto no player de mídia.\n\nFiltros da busca agora abrem em um popover flutuante com animação suave sem empurrar a página em Jogos, Capturas e Processos. Ícones de Capturas e do player de mídia refeitos em traço vetorial nítido (etiqueta, copiar, pasta, abrir externamente, excluir, reiniciar e cortar vídeo). Animações motion suaves em botões, switches, navegação, rolagem e medidores circulares. Armazenamento com cache persistente em disco e pré-atualização silenciosa em segundo plano para abrir instantaneamente com dados sempre atualizados.",
+  "title": "LUA 1.20.18 Beta — Janela nativa Windows 11, animações fluidas, popover de filtros, ícones e armazenamento instantâneo"
 }
