@@ -1,7 +1,7 @@
 {
-  "version": "1.20.12",
+  "version": "1.20.13",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "O Início ganhou o visual Órbita Black com arte do último jogo em degradê, indicadores do PC e cartão de capturas. A biblioteca tem filtros de instalados e favoritos. Clique na capa para ver o perfil, consultar horas e tamanho, abrir a pasta e gerenciar a instalação. A desinstalação exige confirmação. A disponibilidade de imagens e dados depende do launcher.\n\nUse o painel Bateria da barra para acompanhar e fixar periféricos. A antiga página Dispositivos saiu do menu. A troca de categorias nas Configurações agora mantém o conteúdo visível.",
-  "title": "LUA 1.20.12 Beta — Órbita Black e perfis de jogos"
+  "notes": "Armazenamento reúne o total, cada unidade, a ocupação por categoria e as pastas e arquivos em uma grade alinhada. Use a busca e ordene por tamanho, data ou nome. A prévia lê arquivos das pastas pessoais. Use Analisar unidades para incluir subpastas e ver a distribuição detalhada. A análise pode ser cancelada e não apaga arquivos.\n\nO novo Início integra a arte do jogo ao topo. Sistema destaca a placa-mãe e mostra detalhes ao clicar nos indicadores. A biblioteca ganhou uma grade de capas e um perfil para cada jogo, com acesso à pasta, favoritos e gerenciamento da instalação. A marca Eclipse Bold está na janela, no menu flutuante e nos ícones do Windows.",
+  "title": "LUA 1.20.13 Beta — Armazenamento, Órbita e Eclipse Bold"
 }

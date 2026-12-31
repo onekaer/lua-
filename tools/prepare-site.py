@@ -15,12 +15,26 @@ if mac_spec.is_file():
     mac_version=json.loads(mac_spec.read_text())['version']
     assert re.fullmatch(r'\d+\.\d+\.\d+',mac_version)
     tag='mac-v'+mac_version
+    # The two platforms publish independently. Keep the most recent published Mac
+    # build available while a new universal binary is in the queue.
+    releases=json.loads(subprocess.check_output(['gh','release','list','--repo','onekaer/lua-','--limit','100','--json','tagName,isDraft'],text=True))
+    published=[r['tagName'] for r in releases if not r['isDraft'] and re.fullmatch(r'mac-v\d+\.\d+\.\d+',r['tagName'])]
+    if tag not in published and published:
+        tag=max(published,key=lambda t:tuple(map(int,t[5:].split('.'))))
+        mac_version=tag[5:]
     with tempfile.TemporaryDirectory() as tmp:
         result=subprocess.run(['gh','release','download',tag,'--repo','onekaer/lua-','--pattern','LUA-macOS-atualizacoes.json','--pattern','LUA-macOS-previas.zip','--dir',tmp],capture_output=True,text=True)
         if result.returncode==0:
             feed=json.loads((Path(tmp)/'LUA-macOS-atualizacoes.json').read_text())
             assert feed['version']==mac_version and feed['url'].startswith('https://github.com/onekaer/lua-/releases/download/'+tag+'/')
             (root/'mac-update.json').write_text(json.dumps(feed,indent=2)+'\n')
+            for page in ['index.html','mac.html']:
+                html=root/page
+                content=html.read_text(encoding='utf-8-sig')
+                content=re.sub(r'mac-v\d+\.\d+\.\d+',tag,content)
+                content=re.sub(r'LUA-\d+\.\d+\.\d+-macOS-universal.zip','LUA-'+mac_version+'-macOS-universal.zip',content)
+                content=re.sub(r'<span data-mac-version>[^<]*','<span data-mac-version>'+mac_version,content)
+                html.write_text(content,encoding='utf-8')
             dest=root/'assets/mac';dest.mkdir(parents=True,exist_ok=True)
             with zipfile.ZipFile(Path(tmp)/'LUA-macOS-previas.zip') as z:
                 for name in z.namelist():
