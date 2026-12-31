@@ -1,7 +1,7 @@
 {
-  "version": "1.20.20",
+  "version": "1.20.21",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "Menu flutuante e sobreposição de mídia/áudio redesenhados no padrão Órbita Black / Eclipse Bold: todos os cards de Início agora ficam alinhados rente à barra de abas superior, a barra superior trocou o verde antigo pelo padrão branco sobre pílula #262626, o botão Abrir LUA ganhou destaque em branco de alto contraste e o mixer de volume/mídia na sobreposição usa cards escuros com controles e percentuais brancos.\n\nAbrir a Sobreposição (completa ou monitor de FPS) não fecha nem oculta mais a janela principal do LUA.\n\nOtimização geral de fluidez em todo o aplicativo: cache de brushes congelados, ícones SVG, capas e templates XAML; troca de abas sem reconstruir a barra lateral; Configurações com troca instantânea entre sub-abas e carregamento assíncrono de dispositivos de áudio e histórico; rolagem suave reescrita com amortecimento contínuo sincronizado ao vsync.",
-  "title": "LUA 1.20.20 Beta — Menu alinhado no padrão branco, Áudio Órbita Black, Sobreposição sem fechar o app e fluidez geral"
+  "notes": "Menu da Taskbar refinado: botão Abrir LUA estilizado em card escuro (#131313 / borda #262626) harmonizado com os demais cartões e renderização tipográfica unificada (TextFormattingMode.Display) idêntica à do aplicativo principal.\n\nPlayer de mídia instantâneo e mais fluido: resposta imediata (0 ms) ao clicar em reproduzir/pausar com escuta nativa dos eventos de sessão de mídia do Windows (PlaybackInfoChanged e MediaPropertiesChanged), animações suaves com mola nos controles e progresso contínuo a cada segundo.\n\nAtualizador aprimorado com política NoCacheNoStore / Cache-Control: no-cache para sempre consultar a versão mais recente sem reter cache HTTP antigo do Windows.",
+  "title": "LUA 1.20.21 Beta — Botão escuro no Menu da Taskbar, fonte unificada, player instantâneo e atualizador sem cache"
 }
