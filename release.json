@@ -1,7 +1,7 @@
 {
-  "version": "1.20.21",
+  "version": "1.20.22",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "Menu da Taskbar refinado: botão Abrir LUA estilizado em card escuro (#131313 / borda #262626) harmonizado com os demais cartões e renderização tipográfica unificada (TextFormattingMode.Display) idêntica à do aplicativo principal.\n\nPlayer de mídia instantâneo e mais fluido: resposta imediata (0 ms) ao clicar em reproduzir/pausar com escuta nativa dos eventos de sessão de mídia do Windows (PlaybackInfoChanged e MediaPropertiesChanged), animações suaves com mola nos controles e progresso contínuo a cada segundo.\n\nAtualizador aprimorado com política NoCacheNoStore / Cache-Control: no-cache para sempre consultar a versão mais recente sem reter cache HTTP antigo do Windows.",
-  "title": "LUA 1.20.21 Beta — Botão escuro no Menu da Taskbar, fonte unificada, player instantâneo e atualizador sem cache"
+  "notes": "Configurações com busca revisada, seletores em tons neutros e botão Voltar no rodapé da barra lateral. A prévia ao vivo foi removida dessa página.\n\nO player usa a capa como fundo quando ela está disponível. Na sobreposição, o volume geral fica abaixo do player e os aplicativos aparecem juntos, com ícones e controles individuais.\n\nA interface usa a fonte Manrope e mantém o tema preto do LUA.\n\nNa aba Sobreposição, personalize a posição, a aparência e as métricas da barra de FPS.",
+  "title": "LUA 1.20.22 Beta — Configurações, player e mixer de áudio"
 }
