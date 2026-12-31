@@ -14,7 +14,7 @@ enum Page:String,CaseIterable,Identifiable,Hashable {
 struct Game:Identifiable,Codable {var id:String{url.path};let name:String;let url:URL;var cover:String?=nil}
 struct Media:Identifiable {var id:String{url.path};let url:URL;let date:Date;let bytes:Int64;var kind:String{url.pathExtension=="png" ? "Prints" : url.lastPathComponent.hasPrefix("Clipe") ? "Clipes":"Vídeos"}}
 @MainActor final class Model:ObservableObject {
- static let version="0.1.4"
+ static let version="0.1.5"
  @Published var page:Page = .home
  @Published var cpu=0.0
  @Published var ramUsed:Int64=0
