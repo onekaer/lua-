@@ -1,7 +1,7 @@
 {
-  "version": "1.20.14",
+  "version": "1.20.15",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "O Início ganhou colunas iguais, cartões mais compactos em janelas baixas e botões arredondados para Jogar e Detalhes. O painel de baterias prioriza os periféricos com leitura disponível. Sistema destaca a placa-mãe e a aba ativa. A interface usa Segoe UI Variable quando disponível, com textos secundários maiores. A rolagem com a roda do mouse e as transições entre páginas respeitam a opção Animações suaves e a preferência do Windows.",
-  "title": "LUA 1.20.14 Beta — Navegação e tipografia"
+  "notes": "Configurações ganhou sete categorias com menu lateral, seções e seletores escuros. Os cartões de Início, Sistema e Armazenamento recebem destaque por inteiro ao passar o mouse. Sistema destaca a placa de vídeo. Os controles da janela se ajustam à arte do jogo e os botões voltaram ao formato anterior. Armazenamento analisa as unidades locais automaticamente ao abrir a aba e atualiza os resultados em segundo plano enquanto ela está visível. Os arquivos usam os ícones do Windows.",
+  "title": "LUA 1.20.15 Beta — Configurações e armazenamento automático"
 }
