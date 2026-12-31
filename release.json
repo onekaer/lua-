@@ -1,7 +1,7 @@
 {
-  "version": "1.20.16",
+  "version": "1.20.17",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "Capturas ganhou grade e lista, acesso às configurações e editor de cortes com prévia. Salve trechos sem alterar o original. O Início se ajusta à janela sem rolagem. Os controles ficam no topo e a aba Rede foi redesenhada.",
-  "title": "LUA 1.20.16 Beta — Galeria e edição de vídeos"
+  "notes": "Player de mídia e editor de corte de vídeo refeitos: reprodução em tela ampla com barra de transporte padrão (play/pause, -5s/+5s, reiniciar, volume/mudo, atalhos de teclado e etiqueta recolhida no topo) e modo de corte dedicado com linha do tempo única, áreas escurecidas, alças arrastáveis e agulha de posição em tempo real.\n\nCabeçalhos e espaçamentos padronizados em todas as abas no mesmo alinhamento e tipografia. Na aba Jogos, a busca saiu da barra de título e foi para a direita depois de Favoritos junto de Grade/Lista, + Adicionar e opções, com modo lista reformulado. Janela desktop com redimensionamento nativo mais fluido, memória de tamanho, Início nítido sem redução borrada, Rede sem histórico duplicado e Armazenamento com monitoramento mais leve.",
+  "title": "LUA 1.20.17 Beta — Player padrão, corte simplificado, Jogos e espaçamento unificado"
 }

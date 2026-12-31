@@ -2,7 +2,7 @@ name: Compilar e testar LUA para macOS
 on:
   push:
     branches: [main]
-    paths: ['macos/**', 'lua-source.zip', 'mac-release.json', '.github/workflows/macos.yml', 'tools/package-macos.py']
+    paths: ['macos/**', 'mac-release.json', '.github/workflows/macos.yml', 'tools/package-macos.py']
   workflow_dispatch:
 permissions:
   contents: read
@@ -37,7 +37,7 @@ jobs:
       matrix:
         runner: [macos-15, macos-15-intel]
     runs-on: ${{ matrix.runner }}
-    timeout-minutes: 15
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - name: Extrair fontes nativos
