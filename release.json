@@ -1,7 +1,7 @@
 {
-  "version": "1.20.27",
+  "version": "1.20.28",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "Nova introdução completa na primeira instalação do LUA em 5 passos: visão geral dos recursos, personalização imediata da Barra na Taskbar (lado, tamanho, ajuste fino e pílulas), escala da interface e inicialização, atalhos globais editáveis na hora e resumo final.\n\nVocê também pode abrir o guia inicial novamente quando quiser em Configurações → Geral → Abrir guia inicial.",
-  "title": "LUA 1.20.27 Beta — Introdução completa de primeira instalação"
+  "notes": "Nova aba Sistema no menu da Taskbar (3 cards interativos de CPU, Memória e Temperatura com gráfico em largura total e card Meu computador ampliado com placa-mãe, RAM, sistema e armazenamento).\n\nCorreção na leitura de FPS com PresentMon 2.6.0 e jogos com anti-cheat/elevados, correção visual do card de FPS na sobreposição e nova opção para ativar ou desativar completamente a sobreposição.\n\nCorreção do percentual do Delux M900 Pro ao carregar completamente (100%) e guia inicial redesenhado no padrão Órbita Black com texto e ícones nítidos, cantos corretos e abertura automática do app ao concluir.",
+  "title": "LUA 1.20.28 Beta — Sistema detalhado, FPS corrigido, guia nítido e controle da sobreposição"
 }
