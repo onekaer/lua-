@@ -1,7 +1,7 @@
 {
-  "version": "1.20.29",
+  "version": "1.20.30",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "Leitura de bateria 100% dinâmica em todos os protocolos: Delux M900 Pro (estado 0x03 carregando mantém percentual real dinâmico e só marca 100% quando realmente cheio, sem perda de pacotes e com atualização instantânea na interface), Logitech G435 atualizado a cada 30s com expiração automática ao desligar, Areson/CompX/HID++ drenando pacotes antigos e Bluetooth filtrando dispositivos desconectados.\n\nGuia inicial redesenhado sem barra lateral, em largura total no padrão Órbita Black, com prévia fiel da Barra de Tarefas do Windows 11 exibindo as pílulas reais do LUA atualizando dinamicamente conforme você liga, desliga, redimensiona ou muda de lado.",
-  "title": "LUA 1.20.29 Beta — Bateria dinâmica em todos os dispositivos e guia inicial com prévia real do Windows 11"
+  "notes": "Ajustes de nitidez do texto e do monitor de FPS, contraste dos controles e alinhamento da sobreposição. Perfil de jogos com capturas, gerenciamento da instalação e acesso ao launcher. Ícones renovados nos favoritos e no visualizador de capturas.",
+  "title": "LUA 1.20.30 Beta — Jogos, capturas e nitidez da sobreposição"
 }
