@@ -1,7 +1,7 @@
 {
-  "version": "1.20.26",
+  "version": "1.20.27",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "Dispositivos e bateria: renomeie qualquer periférico e escolha entre 15 ícones vetoriais (mouse, teclado, headset, fone in-ear, controle, caixa de som, microfone, webcam, monitor, notebook, celular, relógio, caneta, receptor USB e Bluetooth), com botão compacto de Pin na lista.\n\nReconhecimento automático do controle Machenike G5 Pro via receptor 2.4 GHz (2345:E02F) com ícone de controle e vínculo de bateria XInput quando disponível.\n\nTela inicial alinhada no topo entre Baterias, Armazenamento e Rede, e cor azul padrão (#58D5F0) para dispositivos em carregamento.\n\nNovos atalhos padrão: Shift+Espaço para a sobreposição de FPS e Alt+1 (Gravar), Alt+2 (Clipe) e Alt+3 (Print) para capturas.",
-  "title": "LUA 1.20.26 Beta — Personalização de dispositivos, Machenike G5 Pro e novos atalhos"
+  "notes": "Nova introdução completa na primeira instalação do LUA em 5 passos: visão geral dos recursos, personalização imediata da Barra na Taskbar (lado, tamanho, ajuste fino e pílulas), escala da interface e inicialização, atalhos globais editáveis na hora e resumo final.\n\nVocê também pode abrir o guia inicial novamente quando quiser em Configurações → Geral → Abrir guia inicial.",
+  "title": "LUA 1.20.27 Beta — Introdução completa de primeira instalação"
 }
