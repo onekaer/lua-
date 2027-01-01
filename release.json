@@ -1,7 +1,7 @@
 {
-  "version": "1.20.23",
+  "version": "1.20.24",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "Tipografia aprimorada em todo o aplicativo: renderização DirectWrite Ideal com antialiasing em escala de cinza e peso Medium oficial da Manrope, eliminando o serrilhado.\n\nMixer de áudio da sobreposição alinhado ao padrão escuro Órbita Black (#131313 / #262626) no player, volume geral e lista de aplicativos.\n\nBarra flutuante da sobreposição redesenhada no estilo de cápsula com pílula expansível animada na troca de abas e atalho direto para a Galeria.",
-  "title": "LUA 1.20.23 Beta — Tipografia nítida, mixer escuro e barra da sobreposição com Galeria"
+  "notes": "Antialiasing analítico 8x8 em toda a interface (fontes, bordas arredondadas, círculos e ícones vetoriais), eliminando o serrilhado causado pelo Direct3D 9 em GPUs modernas.\n\nCorrigida exceção de índice fora do limite na aba Armazenamento ao concluir a indexação em segundo plano com painéis da sobreposição abertos.",
+  "title": "LUA 1.20.24 Beta — Nitidez 8x8 em todo o app e correção em Armazenamento"
 }
