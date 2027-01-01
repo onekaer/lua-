@@ -4,7 +4,7 @@
 
 [Baixar pelo GitHub Releases](https://github.com/onekaer/lua-/releases/latest) · [Histórico de versões](https://github.com/onekaer/lua-/releases) · [Canal do atualizador](https://github.com/onekaer/lua-/releases/latest/download/LUA-atualizacoes.json)
 
-**Windows 10/11 x64 · Em beta · Versão atual: 1.20.24**
+**Windows 10/11 x64 · Em beta · Versão atual: 1.20.25**
 
 O app está em desenvolvimento. Sensores, captura de FPS e sobreposições dependem do hardware, das permissões e do jogo. A versão atual ainda não possui assinatura digital de um editor reconhecido e pode receber um aviso do SmartScreen. Veja [distribuição e assinatura](DISTRIBUICAO.md).
 
@@ -88,6 +88,14 @@ Print, gravação comum, áudio/microfone e salvamento do histórico anterior ao
 Vídeos, clipes e prints em áreas separadas. Busque, ordene por data, abra a mídia no player, corte trechos, mostre na pasta ou exclua após revisão. As mídias de demonstração da imagem mostram somente a interface do LUA.
 
 ![Galeria com filtros, miniaturas e ações Mostrar na pasta e Excluir](https://onekaer.github.io/lua-/assets/galeria.png?v=1.10.5)
+
+### Partidas, favoritos e capturas por jogo
+
+Arraste os favoritos na barra lateral para mudar a ordem. O botão direito abre as ações do jogo. Clique no título para ver o resumo e as capturas. Ao encerrar um jogo monitorado, use **Ver resumo** no aviso do LUA.
+
+O resumo compara as duas sessões mais recentes com dados. FPS é a média das leituras disponíveis do processo monitorado. As temperaturas e a memória refletem o PC durante a sessão. Os gráficos mostram até 120 leituras recentes, mantidas para as últimas 80 sessões. Sem leitura, o valor aparece como um traço.
+
+A partir desta versão, o LUA identifica o jogo na tela capturada e salva o vínculo no índice local da galeria. Para associar uma captura antiga ou corrigir o título, abra a mídia na galeria e informe o nome do jogo como aparece na biblioteca. Os arquivos permanecem na pasta de capturas.
 
 ### Jogos instalados
 
