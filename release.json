@@ -1,7 +1,7 @@
 {
-  "version": "1.20.25",
+  "version": "1.20.26",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "Perfil do jogo com resumo de sessão, duração, comparação com a partida anterior e gráficos das leituras disponíveis de FPS, memória do PC e temperaturas de CPU e GPU.\n\nPrints, clipes e gravações recebem o nome do jogo reconhecido e aparecem em Capturas do jogo. A identificação pode ser corrigida no visualizador.\n\nFavoritos com capas locais da Steam, reordenação por arrastar e atalhos pelo botão direito. Melhorias de nitidez e contraste da fonte Manrope.\n\nNa sobreposição, o primeiro botão se chama Início e a altura do painel de áudio acompanha os aplicativos do mixer. Abrir LUA no menu da barra de tarefas volta ao Início.",
-  "title": "LUA 1.20.25 Beta — Resumo da partida, capturas por jogo e favoritos"
+  "notes": "Dispositivos e bateria: renomeie qualquer periférico e escolha entre 15 ícones vetoriais (mouse, teclado, headset, fone in-ear, controle, caixa de som, microfone, webcam, monitor, notebook, celular, relógio, caneta, receptor USB e Bluetooth), com botão compacto de Pin na lista.\n\nReconhecimento automático do controle Machenike G5 Pro via receptor 2.4 GHz (2345:E02F) com ícone de controle e vínculo de bateria XInput quando disponível.\n\nTela inicial alinhada no topo entre Baterias, Armazenamento e Rede, e cor azul padrão (#58D5F0) para dispositivos em carregamento.\n\nNovos atalhos padrão: Shift+Espaço para a sobreposição de FPS e Alt+1 (Gravar), Alt+2 (Clipe) e Alt+3 (Print) para capturas.",
+  "title": "LUA 1.20.26 Beta — Personalização de dispositivos, Machenike G5 Pro e novos atalhos"
 }
