@@ -1,7 +1,7 @@
 {
-  "version": "1.20.34",
+  "version": "1.20.35",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "Site oficial atualizado com todas as 10 capas no vídeo do hero, Menu Rápido centralizado e fiel ao app real no simulador, 8 telas padronizadas em alta resolução 1920x1200 sem dados pessoais e seção de instalação simplificada. Inclui todas as novidades da v1.20.33 (guia em cinco etapas, atalhos e indicador REC compacto).",
-  "title": "LUA 1.20.34 Beta — Site oficial em alta resolução, Menu Rápido fiel e melhorias gerais"
+  "notes": "Site oficial mais enxuto e direto: novos cards de destaque focados em benefícios, remoção da seção redundante de telas, Armazenamento e Rede do simulador fiéis ao aplicativo real e todas as 5 abas do Menu Rápido (Início, Sistema, Bateria com gráfico de projeção, Mídia e Notas) recriadas exatamente como no LUA.",
+  "title": "LUA 1.20.35 Beta — Simulador completo fiel ao app real e site refinado"
 }
