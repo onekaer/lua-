@@ -1,7 +1,7 @@
 {
-  "version": "1.20.30",
+  "version": "1.20.31",
   "base_package": "https://github.com/onekaer/lua-/releases/download/base-v1.9.0/LUA-1.9-Windows-x64.zip",
   "base_sha256": "eac4d41b7cf367256902b9efc4e779843ec25a1bbc95fabc03c97b6ad8925810",
-  "notes": "Ajustes de nitidez do texto e do monitor de FPS, contraste dos controles e alinhamento da sobreposição. Perfil de jogos com capturas, gerenciamento da instalação e acesso ao launcher. Ícones renovados nos favoritos e no visualizador de capturas.",
-  "title": "LUA 1.20.30 Beta — Jogos, capturas e nitidez da sobreposição"
+  "notes": "Novo site oficial do LUA com vídeo de apresentação em tela cheia, simulador interativo completo do aplicativo, prévia interativa de sobreposição com indicador REC, galeria de capturas reais e documentação detalhada. Inclui todas as melhorias da v1.20.30.",
+  "title": "LUA 1.20.31 Beta — Novo site oficial interativo e melhorias gerais"
 }
